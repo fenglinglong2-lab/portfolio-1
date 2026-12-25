@@ -1,0 +1,240 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>龙风玲 · 视觉设计作品集</title><style>
+*{box-sizing:border-box}body{margin:0;background:#fcfdfe;color:#1e3033;font:clamp(16px,1vw,21px)/1.4 Arial,sans-serif}button,a{font:inherit;color:inherit;cursor:pointer}button{border:0;background:none}button:focus-visible,a:focus-visible{outline:2px solid teal}.bar{overflow:hidden;padding-top:1.3vh}.ruler{width:41%;margin:0 auto;height:1vh;background:repeating-linear-gradient(90deg,#999 0 1px,transparent 1px .75vw);position:relative}.ruler:after{content:'';position:absolute;left:50%;height:2.8vh;width:1.5px;background:#647072}.rail{display:flex;width:max-content;position:relative;left:50%;align-items:center;gap:1.4vw;margin:4vh 0 2vh;transition:transform .35s}.rail button{white-space:nowrap;padding:.32em .95em;color:#62696a;font-size:.88em}.rail .sel{background:#e8ebea;color:#182e32;border-radius:2em;font-size:1em}.secondary .ruler{width:100%}.secondary{padding-top:1vh}.home{padding:4.6vh 1.6vw 1vh;min-height:87vh;display:flex;flex-direction:column}.info{display:grid;grid-template-columns:24% 25% 27% 24%;line-height:1.35}.info section:nth-child(2),.info section:last-child{text-align:right}.info section:nth-child(3){padding-left:1.8vw}h2{font-weight:500;font-size:1.2em;margin:0 0 .3em}.info h2{margin-bottom:.85em}p{margin:0}.info a{display:block;text-decoration:underline}.bottom{margin-top:auto;padding-top:4vh}.name{width:100%;display:block;margin-top:3.5vh}.chips button{background:#ebedec;margin:2px;padding:.7em;border-radius:4px;font-size:.8em}.wall{width:83.3%;margin:8vh auto;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5vw}.card{display:block;width:100%;padding:0;margin-bottom:1.4vw;border-radius:1.35vw;overflow:hidden}.card img{width:100%;display:block;transition:transform .25s}.card:hover img{transform:scale(1.025)}small{font-size:.75em;background:#e0e3e2;border-radius:4px;padding:0 .3em;margin-right:.7em}dialog{border:0;border-radius:18px;padding:24px;width:min(600px,90vw);color:inherit}dialog::backdrop{background:#12282aaa}dialog img{width:100%;max-height:60vh;object-fit:contain}dialog button{float:right}.list{max-width:900px;margin:10vh auto;padding:1em}.list button{display:block;border-bottom:1px solid #ccc;text-align:left;width:100%;padding:1em 0}@media(max-width:700px){.info{grid-template-columns:1fr 1fr;gap:24px}.info section:first-child{grid-column:1/-1}.info section:nth-child(n){text-align:left;padding:0}.wall{width:94%;grid-template-columns:repeat(2,1fr);gap:12px}.wall>div{display:contents}.card{align-self:start;border-radius:12px}.home{padding:24px 16px}.ruler{width:90%}.rail{gap:3px}.bottom{padding-top:50px}}
+.secondary .rail{gap:clamp(3px,1.25vw,26px)}@media(max-width:1050px){.secondary .rail{width:auto;left:0;justify-content:center;flex-wrap:wrap;transform:none!important;margin-inline:12px}}
+.reflection{width:calc(100% - 40px);max-width:760px;margin:clamp(38px,8vh,90px) auto 12vh;font-size:clamp(16px,1.15vw,19px);line-height:1.9}
+.reflection header{margin-bottom:2em;padding-bottom:1.25em;border-bottom:1px solid #dce3e3}
+.reflection h1{margin:0 0 .4em;font-size:clamp(28px,3vw,46px);line-height:1.3;letter-spacing:.02em}
+.reflection .byline{margin:0;color:#526363;font-size:.9em}
+.reflection p{margin:0 0 1.05em}
+.reflection h2{margin:1.8em 0 .65em;font-size:1.2em;font-weight:650;line-height:1.45}
+.motto{margin:1.5em 0 0}.motto blockquote{margin:0;font-size:clamp(22px,2.1vw,34px);line-height:1.5}.motto figcaption{margin-top:1.25em;color:#526363;line-height:1.65}.manual{width:min(1200px,calc(100% - 32px));margin:5vh auto 10vh}.manual h1{font-size:clamp(26px,3vw,44px);margin:.6em 0}.manual img{display:block;width:100%;height:auto;margin-bottom:16px}.manual-card{text-decoration:none}.manual-card img{height:auto}.manual-card span{display:block;padding:.65em .8em;background:#ebedec}
+.wall .manual-card {
+  transition: transform 320ms ease, box-shadow 320ms ease;
+}
+.wall > div:nth-child(odd) { --entry-shift: -22px; --entry-angle: -24deg; }
+.wall > div:nth-child(even) { --entry-shift: 22px; --entry-angle: 24deg; }
+.wall > div:nth-child(2) { --column-delay: 55ms; }
+.wall > div:nth-child(3) { --column-delay: 110ms; }
+.wall > div:nth-child(4) { --column-delay: 165ms; }
+.wall .manual-card:nth-child(2) { --row-delay: 75ms; }
+.wall .manual-card:nth-child(3) { --row-delay: 150ms; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .wall .manual-card {
+    animation: work-card-enter 680ms cubic-bezier(.2,.7,.2,1) backwards;
+    animation-delay: calc(var(--column-delay, 0ms) + var(--row-delay, 0ms));
+  }
+  @keyframes work-card-enter {
+    from {
+      opacity: 0;
+      transform: perspective(850px) translate3d(var(--entry-shift, 0px), 28px, -60px)
+        rotateY(var(--entry-angle, 0deg)) rotateX(12deg);
+    }
+    to {
+      opacity: 1;
+      transform: perspective(850px) translate3d(0, 0, 0) rotateY(0deg) rotateX(0deg);
+    }
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .wall .manual-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 26px rgba(28, 42, 42, .15);
+  }
+}
+.wall .manual-card:focus-visible { outline: 2px solid #405e61; outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) {
+  .wall .manual-card { animation: none; transition: none; }
+  .wall .manual-card:hover { transform: none; }
+}
+
+#topnav .bar:first-child .ruler {
+  background-image: repeating-linear-gradient(90deg, #8b9696 0 1px, transparent 1px 12px);
+  background-position: var(--ruler-position, 0px) 0;
+  transition: background-position 540ms cubic-bezier(.22,.75,.22,1);
+}
+#topnav .bar:first-child .rail {
+  transition: transform 540ms cubic-bezier(.22,.75,.22,1);
+}
+#topnav .bar:first-child button {
+  border-radius: 2em;
+  transition: color 220ms ease, background-color 280ms ease;
+}
+#topnav .bar:first-child button:focus-visible {
+  outline: 2px solid #647072;
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  #topnav .bar:first-child .ruler,
+  #topnav .bar:first-child .rail,
+  #topnav .bar:first-child button { transition: none; }
+}
+</style><header id="topnav"></header><main></main><dialog><button autofocus onclick="this.parentNode.close()">关闭 ×</button><h2></h2><div></div></dialog><script>
+const pages=['关于','设计','感悟','人生格言'],cats=['全部','品牌设计','空间文化设计','运营设计','人物IP设计','活动策划'],codes=['','B','S','M','P','A'],names=['The Blake Project','Meow Wolf','Go Global','Theoretical Orange','Gummy','JAQE','20','Hoxton Farms'],tags=[[1],[1,2],[3],[3],[1],[1,2],[4,5],[3]],main=document.querySelector('main'),dlg=document.querySelector('dialog');let page=0,cat=0;
+function rail(items,n,secondary){return '<div class="bar '+(secondary?'secondary':'')+'"><div class="ruler"></div><div class="rail">'+items.map((x,i)=>'<button class="'+(i===n?'sel':'')+'" onclick="'+(secondary?'filterTo':'go')+'('+i+')">'+(secondary&&i?'<small>'+codes[i]+'</small>':'')+x+(secondary&&i===n?' ﹀':'')+'</button>').join('')+'</div></div>'}
+function center(){document.querySelectorAll('.rail').forEach(r=>{let s=r.querySelector('.sel');r.style.transform='translateX(-'+(s.offsetLeft+s.offsetWidth/2)+'px)'})}
+function go(i){location.hash=i===1?'1/'+cat:String(i)}function filterTo(i){location.hash='1/'+i}function show(title,body){dlg.querySelector('h2').textContent=title;dlg.querySelector('div').innerHTML=body;dlg.showModal()}function work(i){show(names[i],'<img src="p'+i+'.webp" alt="'+names[i]+'"><p>'+tags[i].map(t=>cats[t]).join(' · ')+'</p>')}
+const manuals = new Map([
+  ['pingan-reading', {
+    title: '畅游书海·阅见未来',
+    category: 5,
+    labels: ['读书日主视觉', ...Array(9).fill('中国平安读书日活动现场')],
+    width: index => [2048, 2048, 2048, 2048, 2048, 2048, 2048, 2048, 1365, 2048][index],
+    height: index => [1151, 1365, 1365, 1365, 1365, 1365, 1365, 1365, 2048, 1365][index],
+  }],
+  ['xiangyuan-forum', {
+    title: '泰友萃·湘园论坛',
+    category: 5,
+    labels: ['论坛主视觉', ...Array(9).fill('论坛现场照片')],
+    width: index => [2048, 1620, 1620, 1620, 1620, 1620, 1620, 1620, 1620, 1620][index],
+    height: index => [1151, 1080, 1080, 1080, 1080, 1080, 1080, 1080, 1080, 1080][index],
+  }],
+  ['abc-unveiling', {
+    title: '农银养老服务示范基地揭牌仪式',
+    category: 5,
+    labels: ['活动主视觉', '现场致辞', '现场致辞', '现场致辞', '现场致辞', '揭牌环节', '揭牌现场', '揭牌仪式合影'],
+    width: index => index === 0 ? 2048 : 1620,
+    height: index => index === 0 ? 1151 : 1080,
+    extension: index => index > 0 && index < 6 ? '.jpg' : '.webp',
+  }],
+  ['food-packaging', {
+    title: '食品包装设计合集',
+    coverIndex: 3,
+    category: 3,
+    labels: ['老冰棍味包装','老长沙风味魔芋干包装','热压三明治包装','脆爆肚包装','鸭翅中包装','鸭翅根包装','鸭锁骨包装'],
+    width: index => [1280, 1707, 2048, 1977, 1536, 1536, 1536][index],
+    height: index => [1662, 1280, 1230, 1280, 1024, 1024, 1024][index],
+    extension: index => ['.jpg', '.jpg', '.webp', '.jpg', '.jpg', '.jpg', '.jpg'][index],
+  }],
+  ['shuisiyuan', {
+    title: '长沙水思源品牌画册设计',
+    category: 3,
+    labels: ['产品与服务跨页','设计说明与画册总览','前言跨页','城市全景跨页','企业介绍跨页'],
+    width: index => [2048, 1652, 2048, 2048, 2048][index],
+    height: index => [1365, 2048, 1365, 1363, 1365][index],
+  }],
+  ['community-corridor', {
+    title: '社区廉洁文化走廊设计',
+    category: 2,
+    labels: ['居民与社区工作人员主题展墙','辖区共建单位主题展墙','居民主题展墙侧视','走廊全景'],
+    width: index => [1672, 1672, 1672, 1672][index],
+    height: index => [941, 941, 941, 941][index],
+  }],
+  ['abc-shuxiang', {
+    title: '文韵书香·农行筑梦',
+    category: 2,
+    labels: Array.from({length: 8}, (_, index) => index === 0 ? '营业厅全景' : '空间效果图 '+(index+1)),
+    width: index => [1618, 1619, 1617, 1620, 1621, 1618, 1695, 1546][index],
+    height: index => [1074, 1074, 1073, 1074, 1076, 1074, 954, 1026][index],
+  }],
+  ['abc-space', {
+    title: '中国农业银行空间文化设计',
+    category: 2,
+    labels: ['大厅全景','主题展示屏','互动展示区','互动展示区效果图','产品展示墙'],
+    width: index => [1596, 1595, 1056, 1056, 1067][index],
+    height: index => [1061, 1061, 701, 701, 701][index],
+  }],
+  ['longbao', {
+    title: '「龙宝／玉龙」主题文创产品设计',
+    category: 4,
+    labels: Array.from({length: 18}, (_, index) => index === 0 ? '封面' : '方案第'+(index+1)+'页'),
+    height: index => [1448, 1449, 1448, 1448, 1448, 1448, 1448, 1448, 1448, 1448, 1448, 1448, 1448, 1448, 1448, 1448, 1448, 1448][index],
+  }],
+  ['aoko', {
+    title: '奥科板材品牌VIS视觉系统',
+    labels: ['封面','前言','使用指南','基础设计','品牌标志','品牌标志标准制图','品牌标志预留空间','品牌标志最小使用尺寸'],
+    height: () => 1448,
+  }],
+  ['uni', {
+    title: '天赐UNI品牌VIS视觉系统',
+    labels: ['封面','运动美学','健康生活','由你定义','U形标志构思','拱形标志构思','矩形标志构思','标志图形演变','基础系统','标志呈现','标志标准制图','15度设计理念'],
+    height: index => index < 8 ? 1151 : 1152,
+  }],
+]);
+function render(){let h=location.hash.slice(1).split('/').map(Number);page=pages[h[0]]?h[0]:0;if(h.length>1)cat=cats[h[1]]?h[1]:0;if (!topnav.firstElementChild) topnav.innerHTML = rail(pages, page, false);
+const primary = topnav.firstElementChild;
+primary.style.setProperty('--ruler-position', (-page * 48) + 'px');
+primary.querySelectorAll('button').forEach((button, index) => {
+  button.classList.toggle('sel', index === page);
+  if (index === page) button.setAttribute('aria-current', 'page');
+  else button.removeAttribute('aria-current');
+});
+const secondary = primary.nextElementSibling;
+if (secondary) secondary.remove();
+if (page === 1) primary.insertAdjacentHTML('afterend', rail(cats, cat, true));
+if(page===0){main.innerHTML=`
+<div class="home">
+  <div class="info">
+    <section>
+      <h2>龙风玲(3年工作经验)</h2>
+      <p>一名扎根长沙的视觉设计师，拥有丰富的品牌、包装，活动等视觉设计经验，善用 AIGC 拓展创意表达。能独立完成品牌视觉、包装、文创及宣传物料的创意与落地执行。</p>
+    </section>
+    <section>
+      <h2>案例展示</h2>
+      <a href="#1/1">品牌设计</a>
+      <a href="#1/2">空间文化设计</a>
+      <a href="#1/3">运营设计</a>
+      <a href="#1/0">线下物料设计</a>
+      <a href="#1/0">查看更多..</a>
+    </section>
+    <section>
+      <h2>经历</h2>
+      <p>源图文化:视觉设计师(2026)<br>博与文品牌设计:视觉设计师(2024-2026)<br>致力上行文化:视觉设计师(2022-2024)<br>自由设计师(2021-2024)</p>
+    </section>
+    <section>
+      <h2>个人荣誉</h2>
+      <a href="#honors">时报金犊奖优秀奖</a>
+      <a href="#honors">中国创意设计年鉴金奖</a>
+      <a href="#honors">第八届学院派奖三等奖</a>
+      <a href="#honors">中国创意设计年鉴金奖</a>
+      <a href="#honors">年国际设计大赛(互艺奖)优秀奖</a>
+      <a href="#honors">查看更多..</a>
+    </section>
+  </div>
+  <div class="bottom">
+    <div class="chips">
+      <button onclick="show(this.textContent,'1810601910@qq.com')">邮箱</button>
+      <button onclick="show(this.textContent,'19119212285')">联系电话</button>
+      <button onclick="show(this.textContent,'ly1810601910')">微信号</button>
+      <button onclick="show(this.textContent,'1810601910')">QQ号码</button>
+      <button onclick="show(this.textContent,'湖南·长沙')">目前所在地区</button>
+    </div>
+    <img class="name" src="long-fengling.svg" alt="LONG FENGLING" width="1098" height="199" style="height:auto">
+  </div>
+</div>`;
+if(location.hash==='#honors'){
+  const awards = Array.from(main.querySelectorAll('a[href="#honors"]')).slice(0,-1);
+  show('个人荣誉', '<ul>'+awards.map(award=>'<li>'+award.textContent+'</li>').join('')+'</ul>');
+  history.replaceState(null,'',location.pathname+location.search);
+}
+}else if(page===1 && manuals.has(location.hash.split('/')[2])){
+  const slug = location.hash.split('/')[2];
+  const {title, labels, height, width = () => 2048, extension = () => '.webp'} = manuals.get(slug);
+  const images = labels.map((label, index) =>
+    '<img src="'+slug+'/'+(index+1)+extension(index)+'" alt="'+label+'" width="'+width(index)+'" height="'+height(index)+'" loading="'+(index ? 'lazy' : 'eager')+'">'
+  ).join('');
+  main.innerHTML='<article class="manual"><a href="#1/'+cat+'">返回作品列表</a><h1>'+title+'</h1>'+images+'</article>';
+}else if(page===1){let cols=['','','',''],j=0;
+  for(const [slug, {title, height, width = () => 2048, extension = () => '.webp', coverIndex = 0, category = 1}] of manuals){
+    if(cat===0 || cat===category){
+      cols[j++]='<a class="card manual-card" href="#1/'+cat+'/'+slug+'"><img src="'+slug+'/'+(coverIndex+1)+extension(coverIndex)+'" alt="" width="'+width(coverIndex)+'" height="'+height(coverIndex)+'"><span>'+title+'</span></a>';
+    }
+  }
+  const hiddenExamples = names;
+  names.forEach((x,i)=>{if(!hiddenExamples.includes(x) && (!cat||tags[i].includes(cat)))cols[j++%4]+='<button class="card" onclick="work('+i+')"><img src="p'+i+'.webp" alt="'+x+'"></button>'});main.innerHTML='<div class="wall">'+cols.map(c=>'<div>'+c+'</div>').join('')+'</div>'}else if(page===2){main.innerHTML=`<article class="reflection" lang="zh-CN">
+  <header>
+    <h1>设计的价值，是把问题解决得好看</h1>
+    <p class="byline">龙风玲｜视觉设计师</p>
+  </header>
+  <p>刚开始做设计时，我最在意的是画面好不好看。字体有没有特点，配色能不能吸引人，版式能不能让人多看一眼。后来做了品牌视觉、活动主视觉和空间文化项目，我开始在打开软件之前先问一句：客户希望通过这次设计解决什么问题？</p>
+  <p>这个问题会改变我对画面的判断。一张海报第一眼很抓人，但观众找不到报名方式，客户就很难通过它招募参与者。一面文化墙看起来很丰富，但居民经过时看不懂它在讲什么，原本想传达的社区故事也就没能被读到。我理解的好设计，是先帮客户解决实际问题，再用审美让信息更清楚、让人更愿意看。</p>
+  <h2>先弄清楚，客户为什么需要这次设计</h2>
+  <p>客户说“帮我做一张大气一点的海报”，这是一个审美偏好。我会接着问，这张海报会放在哪里，谁会看到，希望他们看完之后做什么。这些答案决定了画面里什么应该最醒目，什么信息需要放在一起，什么内容可以留到下一层。</p>
+  <p>比如做一场活动的主视觉，现场大屏要让人隔着一段距离就能认出主题，手机邀请函则要让人快速找到时间、地点和报名入口。同一套字体、色彩和核心图形可以贯穿两种场景，信息的顺序和版式却要跟着用途调整。客户要的是一套能在各个场景里用起来的活动视觉，每一张延展都有自己的任务。</p>
+  <h2>让审美参与解决问题</h2>
+  <p>做非遗文化空间时，地图既要完整标注项目，也要让第一次来的人知道从哪里看起。我会先把观众熟悉的街区和地标做成容易辨认的参照，再用色彩和标注层级区分非遗点位。观众可以从自己认识的地方开始读，慢慢发现附近有哪些非遗项目。</p>
+  <p>这时候，留白、色彩、字号和图形都有具体的作用。留白让密集的信息容易辨认，色彩帮观众找到重点，统一的图形语言让地图和整个展陈空间形成呼应。好看本身就可以帮助解决问题。它让人愿意走近，也让人更容易看懂。</p>
+  <p>现在回看一个项目，我会从客户和使用者两边判断它做得怎么样。客户想传达的内容有没有被看见？观众能不能顺利找到自己需要的信息？画面有没有呈现出与品牌和现场相符的气质？当这些都能在同一套设计里实现，我才觉得字体、颜色和版式上的每一个决定有了意义。</p>
+</article>`}else{main.innerHTML='<section class="list"><h2>人生格言</h2><figure class="motto"><blockquote lang="en"><p>“A designer knows he has achieved perfection not when there is nothing left to add, but when there is nothing left to take away.”</p></blockquote><figcaption>—安托万·德·圣埃克苏佩里：完美设计在于精简，删去冗余。</figcaption></figure></section>'}center()}
+onhashchange=()=>{render();window.scrollTo(0,0)};onresize=center;render();document.addEventListener('keydown',e=>{if(dlg.open||e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const d=e.key==='ArrowRight'?1:-1;if(document.activeElement.closest('.secondary'))filterTo((cat+d+cats.length)%cats.length);else go((page+d+4)%4)}});document.querySelector('header').addEventListener('wheel',e=>{if(Math.abs(e.deltaX)<20)return;e.preventDefault();if(window.locked)return;window.locked=true;setTimeout(()=>window.locked=false,400);let d=Math.sign(e.deltaX);if(e.target.closest('.secondary'))filterTo((cat+d+cats.length)%cats.length);else go((page+d+4)%4)},{passive:false})
+</script></html>
